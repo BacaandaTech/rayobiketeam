@@ -15,3 +15,6 @@ Sitio estático sin compilación ni dependencias de Node. Publica esta carpeta (
 
 ## Cambios V1.1
 Historia breve en inicio, historia completa y sección profesional en /equipo/, frase de marca en todos los pies de página. Se reutilizan las fotos 01 y 02 del lote original y se incorporan dos imágenes adicionales optimizadas. No se altera la configuración de Netlify ni el formulario. No se requieren variables nuevas.
+
+## V1.2 — Editorial Sport
+Rediseño global, heroes fotográficos comerciales, nueva fotografía de ciclismo y comunidad como protagonista en Somos Rayo. No cambia la configuración de Netlify ni los formularios.

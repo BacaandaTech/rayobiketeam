@@ -190,5 +190,26 @@
     "id": "historia-ciclismo",
     "asset": "historia-ciclismo",
     "duplicado": false
+  },
+  {
+    "original": "CICLISMO.webp",
+    "id": "ciclismo-rayo",
+    "asset": "ciclismo-rayo",
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "image(7).webp",
+    "id": "origen-rayo",
+    "asset": "origen-rayo",
+    "dimensions": [
+      1200,
+      728
+    ],
+    "duplicado": true,
+    "nota": "Encuadre seleccionado de historia-carrera"
   }
 ]
