@@ -1,0 +1,182 @@
+[
+  {
+    "original": "fotografias/01_6720_006054.jpeg",
+    "id": "01",
+    "asset": "01",
+    "dimensions": [
+      642,
+      960
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/02_137_m-FPIX-11-01171471-DIGITAL_HIGHRES-6720_081248-34616335.jpeg",
+    "id": "02",
+    "asset": "02",
+    "dimensions": [
+      2139,
+      3200
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/03_0203fca1-dfa2-45c7-9a16-9538585e5fbb.jpeg",
+    "id": "03",
+    "asset": "03",
+    "dimensions": [
+      1600,
+      1067
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/04_40d8430f-b8f3-4ccf-b073-94d69de913c0.jpeg",
+    "id": "04",
+    "asset": "04",
+    "dimensions": [
+      1067,
+      1600
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/05_e22c9348-e86d-42e3-811b-9d5588105123.jpeg",
+    "id": "05",
+    "asset": "05",
+    "dimensions": [
+      1200,
+      1600
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/06_IMG_9443.jpeg",
+    "id": "06",
+    "asset": "06",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/07_IMG_0334(1).jpeg",
+    "id": "07",
+    "asset": "07",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/08_IMG_0696.jpeg",
+    "id": "08",
+    "asset": "08",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/09_IMG_6528.jpeg",
+    "id": "09",
+    "asset": "09",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/10_IMG_7815.jpeg",
+    "id": "10",
+    "asset": "10",
+    "dimensions": [
+      1536,
+      1152
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/11_IMG_4270.jpeg",
+    "id": "11",
+    "asset": "11",
+    "dimensions": [
+      1365,
+      2048
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/12_6a57b292-1e50-41d9-a6ed-1cb2f10db6db.jpeg",
+    "id": "12",
+    "asset": "12",
+    "dimensions": [
+      1200,
+      1600
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/13_IMG_0696(1).jpeg",
+    "id": "13",
+    "asset": "08",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": true
+  },
+  {
+    "original": "fotografias/14_IMG_0334(2).jpeg",
+    "id": "14",
+    "asset": "07",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": true
+  },
+  {
+    "original": "fotografias/15_IMG_3788.jpeg",
+    "id": "15",
+    "asset": "15",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/16_IMG_3867(1).jpeg",
+    "id": "16",
+    "asset": "16",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/17_IMG_1306.jpeg",
+    "id": "17",
+    "asset": "17",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "fotografias/18_IMG_3779.jpeg",
+    "id": "18",
+    "asset": "18",
+    "dimensions": [
+      1152,
+      1536
+    ],
+    "duplicado": false
+  }
+]
