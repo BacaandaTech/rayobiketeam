@@ -211,5 +211,55 @@
     ],
     "duplicado": true,
     "nota": "Encuadre seleccionado de historia-carrera"
+  },
+  {
+    "original": "AJUSTE V1.2.1 usuario - hero metodologia",
+    "id": "metodologia-hero",
+    "asset": "metodologia-hero",
+    "dimensions": [
+      1536,
+      2048
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "AJUSTE V1.2.1 usuario - momentos equipo foto 4",
+    "id": "equipo-momento-01",
+    "asset": "equipo-momento-01",
+    "dimensions": [
+      1200,
+      1600
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "AJUSTE V1.2.1 usuario - momentos equipo foto 5",
+    "id": "equipo-momento-02",
+    "asset": "equipo-momento-02",
+    "dimensions": [
+      1200,
+      1600
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "AJUSTE V1.2.1 usuario - tarjeta running home foto 6",
+    "id": "running-home",
+    "asset": "running-home",
+    "dimensions": [
+      1142,
+      2048
+    ],
+    "duplicado": false
+  },
+  {
+    "original": "AJUSTE V1.2.2 usuario - hero triatlón natación",
+    "id": "triatlon-hero-usuario",
+    "asset": "triatlon-hero-usuario",
+    "dimensions": [
+      1668,
+      2048
+    ],
+    "duplicado": false
   }
 ]
