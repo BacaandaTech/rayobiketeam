@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rayo Bike Team</title>
+<meta name="description" content="Entrenamientos personalizados de triatlón, ciclismo y carrera en Cuautitlán Izcalli y a distancia. Empieza desde tu nivel actual.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Poppins;src:url(poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{color-scheme:light;--rojo:#A3031E;--verde:#6C8E71;--negro:#111318;--carbon:#22262D;--blanco:#FFFFFF;--gris:#AEB4BD;--g:clamp(20px,4vw,60px);--sec:clamp(72px,9vw,120px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blanco);color:var(--negro);font:400 16px/1.6 Poppins,Arial,sans-serif;letter-spacing:.02em;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0;font-weight:400;border:0}ul,ol{list-style:none}
+h1,h2,h3,.up{text-transform:uppercase;letter-spacing:.1em;line-height:1.12}
+h2{font-size:clamp(26px,3.7vw,50px);text-wrap:balance}h3{font-size:18px;line-height:1.3}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.3em;text-decoration-thickness:1px}
+[hidden]{display:none!important}
+.k{background:var(--negro);color:var(--blanco)}.r{background:var(--rojo);color:var(--blanco)}.v{background:var(--verde);color:var(--negro)}
+.p{padding:var(--sec) var(--g)}.two{display:grid;grid-template-columns:1fr 1fr}.gap{column-gap:var(--g)}
+.txt{max-width:56ch}.txt p+p{margin-top:20px}.lead{font-size:18px}
+.big span{display:block;white-space:nowrap}.big{line-height:1.04;font-size:calc((100vw - 2*var(--g))/var(--n))}
+.btn{--b:var(--rojo);--t:var(--blanco);display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 28px;border:0;border-radius:0;background:var(--b);color:var(--t);font:400 13px/1.3 Poppins,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;text-align:center;cursor:pointer;transition:opacity .2s}
+.k .btn,.r .btn,.card .btn,.gal .btn{--b:var(--blanco);--t:var(--negro)}.v .btn{--b:var(--negro)}
+.btn:hover{opacity:.85}.btns{display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px;margin-top:30px;max-width:100%}
+@media(max-width:560px){.btns{display:grid;grid-auto-flow:row;width:100%}}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}h1:focus{outline:0}
+.hair>*{border-top:1px solid;padding:20px 0}.hair>:last-child{border-bottom:1px solid}
+@media(max-width:760px){.two{grid-template-columns:1fr}.gap{row-gap:40px}.big{font-size:calc((100vw - 2*var(--g))/var(--m))}}
+@media(min-width:761px){.big .j{display:inline}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-999px;top:0;z-index:9}.skip:focus{left:10px;top:10px;background:#fff;color:#111318}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:20px var(--g)}
+.nav ul{display:flex;gap:clamp(14px,2.2vw,34px)}.nav a+ul{justify-content:flex-end}
+.nav li a{display:block;padding:12px 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.nav a[aria-current],.nav a:hover{text-decoration:underline}
+.logo{display:block;width:clamp(120px,12vw,160px)}
+.ico{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:0;color:inherit;cursor:pointer;padding:0}
+.ico svg,.arr svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.4}
+@media(max-width:1060px){.nav ul{display:none}.ico{display:flex}.nav .ico:last-child{justify-self:end}}
+#menu{border:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;padding:20px var(--g) 40px;background:var(--rojo);color:#fff}
+#menu .ico{display:flex;margin-left:auto}#menu li a{display:block;padding:9px 0;font-size:clamp(22px,6.4vw,38px);line-height:1.2;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+</style>
+<a class="skip btn" href="#contenido">Saltar al contenido</a>
+<header class="k">
+<nav class="nav" aria-label="Principal">
+<button class="ico" id="abrir" aria-label="Abrir menú" aria-haspopup="dialog"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2 9h22M2 17h22"/></svg></button>
+<ul><li><a href="#triatlon">Triatlón</a><li><a href="#ciclismo">Ciclismo</a><li><a href="#running">Running</a></ul>
+<a class="logo" href="#inicio" aria-label="Rayo Bike Team, inicio"><img src="img/Rayo_Bike-11.webp" width="900" height="330" alt=""></a>
+<ul><li><a href="#metodologia">Metodología</a><li><a href="#equipo">Somos Rayo</a><li><a href="#planes">Planes</a><li><a href="#contacto">Contacto</a></ul>
+<a class="ico" data-wa href="https://wa.me/525653265720" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 23l1.6-5.2A10 10 0 1 1 8.4 21.500z"/><path d="M9 11.500h8M9 15h5"/></svg></a>
+</nav>
+</header>
+<dialog id="menu" aria-label="Menú">
+<button class="ico" id="cerrar" aria-label="Cerrar menú"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 4l18 18M22 4L4 22"/></svg></button>
+<ul><li><a href="#inicio">Inicio</a><li><a href="#triatlon">Triatlón</a><li><a href="#ciclismo">Ciclismo</a><li><a href="#running">Running</a><li><a href="#metodologia">Metodología</a><li><a href="#equipo">Somos Rayo</a><li><a href="#planes">Planes</a><li><a href="#eventos">Eventos</a><li><a href="#contacto">Contacto</a></ul>
+</dialog>
+
+<main id="contenido">
+<!-- Cada sección indica en data-v las páginas donde aparece. -->
+
+<!-- ===== PORTADAS ===== -->
+<style>
+.hero{padding:clamp(24px,4vw,56px) var(--g) clamp(30px,4vw,56px)}
+.hero .sub{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 40px;margin-top:clamp(22px,2.6vw,36px)}
+.hero .sub p{max-width:52ch}.hero .btns{margin:0}
+.foto{height:min(74vh,56vw);min-height:340px;background:var(--carbon)}
+</style>
+<section class="k" data-v="inicio">
+<div class="hero"><h1 class="big" style="--n:10.12;--m:6.9"><span>Tu próximo <span class="j">reto</span></span><span>comienza <span class="j">aquí.</span></span></h1>
+<div class="sub"><p>Entrenamientos personalizados de triatlón, ciclismo y carrera. No necesitas ser experto para empezar.</p><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Pedir información</a><a class="btn" href="#planes">Ver planes</a></div></div></div>
+<div class="foto"><img src="img/foto-03-1800.webp" srcset="img/foto-03-640.webp 640w,img/foto-03-1800.webp 1800w" sizes="100vw" fetchpriority="high" style="object-position:40% 45%" alt="Dos corredores avanzan juntos por la avenida durante una carrera; ella lleva la playera de Rayo Bike Team"></div>
+</section>
+
+<section class="k" data-v="triatlon" hidden>
+<div class="hero"><h1 class="big" style="--n:5.27;--m:5.26"><span>Triatlón</span></h1>
+<div class="sub"><p>Nadar, rodar y correr dentro de un mismo plan, organizado alrededor de tu semana y de la distancia que quieres lograr.</p><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Quiero hacer triatlón</a></div></div></div>
+<div class="foto"><img loading="lazy" src="img/triatlon-2000.webp" srcset="img/triatlon-1000.webp 1000w,img/triatlon-2000.webp 1536w" sizes="100vw" style="object-position:50% 72%" alt="Dos nadadores en el agua, con gorras roja y amarilla"></div>
+</section>
+<section class="k" data-v="ciclismo" hidden>
+<div class="hero"><h1 class="big" style="--n:5.44;--m:5.44"><span>Ciclismo</span></h1>
+<div class="sub"><p>Desde tus primeras rutas hasta un gran fondo. Construye resistencia con una preparación hecha para ti.</p><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Quiero entrenar ciclismo</a></div></div></div>
+<div class="foto"><img loading="lazy" src="img/ciclismo-lluvia-2000.webp" srcset="img/historia-ciclismo-640.webp 640w,img/ciclismo-lluvia-2000.webp 2000w" sizes="100vw" style="object-position:60% 65%" alt="Ciclista a velocidad sobre el pavimento mojado"></div>
+</section>
+<section class="k" data-v="running" hidden>
+<div class="hero"><h1 class="big" style="--n:5.05;--m:5.05"><span>Running</span></h1>
+<div class="sub"><p>Da tus primeros kilómetros o prepara tu siguiente maratón, con una carga que avanza a tu ritmo.</p><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Quiero correr con Rayo</a></div></div></div>
+<div class="foto"><img loading="lazy" src="img/foto-07-1200.webp" srcset="img/foto-07-640.webp 640w,img/foto-07-1200.webp 1152w" sizes="100vw" style="object-position:50% 36%" alt="Grupo de corredores entre los árboles de un parque; al frente, un atleta con la playera del equipo"></div>
+</section>
+<section class="k" data-v="metodologia" hidden>
+<div class="hero"><h1 class="big" style="--n:8.14;--m:8.14"><span>Metodología</span></h1>
+<div class="sub"><p>Un proceso claro: saber dónde estás, decidir a dónde vas y ajustar el camino cada semana.</p><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Empezar mi evaluación</a></div></div></div>
+<div class="foto"><img loading="lazy" src="img/foto-18-1200.webp" srcset="img/foto-18-640.webp 640w,img/foto-18-1200.webp 1152w" sizes="100vw" style="object-position:50% 72%" alt="Ciclista a contraluz en una carretera abierta"></div>
+</section>
+<section class="k" data-v="equipo" hidden>
+<div class="hero"><h1 class="big" style="--n:7.46;--m:7.46"><span>Somos Rayo</span></h1>
+<div class="sub"><p>Principiantes, deportistas recreativos y competidores que entrenan como un solo equipo.</p></div></div>
+<div class="foto"><img loading="lazy" src="img/foto-10-1800.webp" srcset="img/foto-10-640.webp 640w,img/foto-10-1800.webp 1800w" sizes="100vw" style="object-position:50% 62%" alt="Atletas de Rayo Bike Team reunidos junto a la carpa del equipo"></div>
+</section>
+<section class="k" data-v="planes" hidden>
+<div class="hero"><h1 class="big" style="--n:9.32;--m:4.67"><span>Un plan <span class="j">para ti</span></span></h1>
+<div class="sub"><p>Una mensualidad, las disciplinas que quieras combinar y un entrenador que ajusta contigo.</p></div></div>
+<div class="foto"><img loading="lazy" src="img/ciclista-sonrisa-1600.webp" srcset="img/ciclista-sonrisa-800.webp 800w,img/ciclista-sonrisa-1600.webp 1600w" sizes="100vw" style="object-position:50% 46%" alt="Ciclista sonríe con los brazos cruzados junto a su bicicleta"></div>
+</section>
+<section class="k" data-v="eventos" hidden>
+<div class="hero"><h1 class="big" style="--n:4.95;--m:4.95"><span>Eventos</span></h1>
+<div class="sub"><p>Sesiones del equipo y competencias. Solo publicamos fechas confirmadas.</p></div></div>
+</section>
+<section class="k" data-v="contacto" hidden>
+<div class="hero" style="padding-bottom:0"><h1 class="big" style="--n:5.89;--m:5.89"><span>Hablemos</span></h1></div>
+</section>
+
+<!-- ===== DISCIPLINAS (inicio) ===== -->
+<style>
+.card{position:relative;display:grid;place-items:end center;height:clamp(420px,56vw,860px);color:#fff;text-align:center;background:var(--carbon);overflow:hidden}
+.card.w{height:clamp(420px,50vw,760px)}.card img{position:absolute;inset:0}.card::after{content:"";position:absolute;inset:0;background:var(--negro);opacity:.5}
+.card div{position:relative;z-index:1;padding:20px 20px clamp(36px,4.5vw,64px)}.card h2{font-size:clamp(30px,4vw,54px)}.card p{margin-top:12px}.card .btn{margin-top:26px}
+</style>
+<section data-v="inicio" aria-label="Disciplinas">
+<div class="card w"><img loading="lazy" src="img/triatlon-2000.webp" srcset="img/triatlon-1000.webp 1000w,img/triatlon-2000.webp 1536w" sizes="100vw" style="object-position:50% 88%" alt=""><div><h2>Triatlón</h2><p>Del primer triatlón al 70.3</p><a class="btn" href="#triatlon" aria-label="Ver triatlón">Ver disciplina</a></div></div>
+<div class="two">
+<div class="card"><img loading="lazy" src="img/hero-ciclismo-2000.webp" style="object-position:50% 20%" alt=""><div><h2>Ciclismo</h2><p>De tus primeras rutas al gran fondo</p><a class="btn" href="#ciclismo" aria-label="Ver ciclismo">Ver disciplina</a></div></div>
+<div class="card"><img loading="lazy" src="img/corredora-roja-1600.webp" srcset="img/corredora-roja-800.webp 800w,img/corredora-roja-1600.webp 1600w" sizes="(max-width:760px) 100vw,50vw" style="object-position:60% 62%" alt=""><div><h2>Running</h2><p>De tus primeros 5K al maratón</p><a class="btn" href="#running" aria-label="Ver running">Ver disciplina</a></div></div>
+</div>
+</section>
+
+<!-- ===== DETALLE DE CADA DISCIPLINA ===== -->
+<style>
+.dist>li{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--g);align-items:baseline;padding:clamp(20px,2.6vw,34px) 0}
+.dist h3{font-size:clamp(24px,4.6vw,64px);line-height:1.1}
+@media(max-width:760px){.dist>li{grid-template-columns:1fr;row-gap:8px}}
+.intro{margin-bottom:50px}
+</style>
+<section class="p" data-v="triatlon" hidden>
+<div class="two gap intro"><h2>Elige tu distancia</h2><p class="txt">Si nunca has hecho un triatlón, empezamos por ahí. Si ya compites, partimos de tu experiencia y de tu siguiente meta.</p></div>
+<ul class="hair dist"><li><h3>Primer triatlón</h3><p>Pierde el miedo al agua abierta y a las transiciones. La distancia la definimos según tu punto de partida.</p><li><h3>Sprint</h3><p>750 m de natación, 20 km de ciclismo y 5 km de carrera.</p><li><h3>Olímpico</h3><p>1.5 km de natación, 40 km de ciclismo y 10 km de carrera.</p><li><h3>70.3</h3><p>1.9 km de natación, 90 km de ciclismo y 21.1 km de carrera.</p></ul>
+</section>
+<section class="p" data-v="ciclismo" hidden>
+<div class="two gap intro"><h2>¿Hacia dónde quieres rodar?</h2><p class="txt">Tu plan parte de la bici que tienes, los días que puedes entrenar y la ruta que te ilusiona.</p></div>
+<ul class="hair dist"><li><h3>Primeras rutas</h3><p>Confianza sobre la bici, manejo básico y constancia para salir cada semana.</p><li><h3>Resistencia</h3><p>Más tiempo y más kilómetros, con una carga que sube de forma ordenada.</p><li><h3>Gran fondo</h3><p>Preparación para rutas largas: ritmo, subidas y estrategia para el día del evento.</p><li><h3>Tu objetivo</h3><p>Preparación individual para una meta o una competencia que ya tienes en mente.</p></ul>
+</section>
+<section class="p" data-v="running" hidden>
+<div class="two gap intro"><h2>Elige tu siguiente meta</h2><p class="txt">No importa si hoy caminas y trotas o si ya corriste un maratón: el plan se construye desde tu nivel actual.</p></div>
+<ul class="hair dist"><li><h3>Empezar a correr</h3><p>Crea el hábito alternando caminata y trote hasta correr de forma continua.</p><li><h3>5K y 10K</h3><p>Tu primera carrera, o una mejor versión de la que ya conoces.</p><li><h3>Medio maratón</h3><p>21.1 km con trabajo de resistencia, ritmo y recuperación.</p><li><h3>Maratón</h3><p>42.2 km preparados con tiempo, semana a semana.</p></ul>
+</section>
+
+<!-- ===== COMUNIDAD ===== -->
+<style>
+.ed{align-items:stretch}.ed .in{padding:var(--sec) var(--g);align-self:center}.ed .in .txt{margin-top:26px}.ed figure{min-height:clamp(380px,56vw,820px);position:relative}.ed figure img{position:absolute;inset:0}
+</style>
+<section class="two ed" data-v="inicio">
+<div class="in"><h2>Distintos objetivos. Un mismo equipo.</h2><div class="txt"><p>Hay quien entrena para su primera carrera y quien prepara un 70.3. Cada persona sigue su propio plan, y en las sesiones grupales coincidimos todos.</p></div><div class="btns"><a class="btn" href="#equipo">Conocer al equipo</a></div></div>
+<figure><img loading="lazy" src="img/foto-10-1800.webp" srcset="img/foto-10-640.webp 640w,img/foto-10-1800.webp 1800w" sizes="(max-width:760px) 100vw,75vw" style="object-position:42% 50%" alt="Atletas de Rayo Bike Team reunidos después de una carrera"></figure>
+</section>
+<section class="p two gap" data-v="equipo" hidden><h2>Distintos objetivos. Un mismo equipo.</h2><div class="txt lead"><p>Creemos en el valor de volver a empezar, en respetar el proceso de cada persona y en transformar los «no» en nuevas posibilidades.</p><p>Aquí conviven principiantes, deportistas recreativos y atletas con metas competitivas. Entrenamos con responsabilidad: seguimos las indicaciones médicas y respetamos los límites de cada quien.</p></div></section>
+
+<!-- ===== MÉTODO ===== -->
+<style>.steps{margin-top:40px}.steps p{margin-top:6px;color:var(--gris)}
+.gal{position:relative;min-height:clamp(420px,56vw,820px)}.gal .car{position:absolute;inset:0}.gal .car li{flex-basis:100%;height:100%}.gal .arr{position:absolute;right:20px;bottom:20px;gap:2px}
+</style>
+<section class="k two ed" data-v="inicio triatlon ciclismo running metodologia">
+<div class="in"><h2>Tu plan se mueve contigo</h2>
+<ol class="hair steps"><li><h3>Evaluación</h3><p>Conocemos tu nivel, tu experiencia y lo que quieres lograr.</p><li><h3>Plan en TrainingPeaks</h3><p>Recibes tu planificación semanal, hecha para tus días y disciplinas.</p><li><h3>Seguimiento</h3><p>Revisamos tu avance y resuelves dudas directo con tu entrenador.</p><li><h3>Revisión de metas</h3><p>Ajustamos el plan según tu evolución y definimos lo que sigue.</p></ol>
+</div>
+<div class="gal" id="gal" role="group" aria-label="Fotografías de entrenamiento">
+<ul class="car" id="carPlan" tabindex="0" aria-label="Fotografías de entrenamiento">
+<li><img loading="lazy" src="img/metodologia.webp" style="object-position:50% 45%" alt="Dos ciclistas ruedan uno al lado del otro durante un entrenamiento">
+<li><img loading="lazy" src="img/triatlon-1000.webp" style="object-position:50% 78%" alt="Dos nadadores en el agua, con gorras roja y amarilla">
+<li><img loading="lazy" src="img/foto-07-1200.webp" srcset="img/foto-07-640.webp 640w,img/foto-07-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 45%" alt="Grupo de corredores entre los árboles de un parque">
+<li><img loading="lazy" src="img/ruta-bosque-1600.webp" srcset="img/ruta-bosque-800.webp 800w,img/ruta-bosque-1600.webp 1152w" sizes="(max-width:760px) 100vw,50vw" style="object-position:45% 70%" alt="Dos ciclistas avanzan por una carretera entre árboles">
+<li><img loading="lazy" src="img/corredora-turquesa-1600.webp" srcset="img/corredora-turquesa-800.webp 800w,img/corredora-turquesa-1600.webp 1600w" sizes="(max-width:760px) 100vw,50vw" style="object-position:40% 62%" alt="Corredora con chaleco de hidratación rojo sube una explanada de piedra">
+<li><img loading="lazy" src="img/running.webp" style="object-position:50% 40%" alt="Corredor saluda a la cámara durante una carrera">
+<li><img loading="lazy" src="img/foto-01-1200.webp" style="object-position:50% 40%" alt="Ciclista en posición aerodinámica con uniforme verde y negro">
+</ul>
+<div class="arr"><button class="btn" id="planPrev" aria-label="Foto anterior"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M24 13H3M11 5l-8 8 8 8"/></svg></button><button class="btn" id="planPausa" aria-label="Pausar el cambio automático"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M9 5v16M17 5v16"/></svg></button><button class="btn" id="planNext" aria-label="Foto siguiente"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2 13h21M15 5l8 8-8 8"/></svg></button></div>
+</div>
+</section>
+
+<!-- ===== HISTORIA ===== -->
+<style>.hist{position:relative;overflow:hidden}.hist .two{margin-top:clamp(36px,5vw,70px)}.hist>*{position:relative}.rel{max-width:780px}.rel .abre{font-size:clamp(24px,3vw,42px);line-height:1.35;margin:clamp(36px,5vw,70px) 0;text-wrap:balance}.rel>div{border-top:1px solid;padding:34px 0 40px}.rel h3{font-size:clamp(22px,2.4vw,32px)}.rel>div p{margin-top:14px;font-size:clamp(17px,1.5vw,20px);line-height:1.7}.rel .abre:last-child{margin-bottom:0}.hist .iso{position:absolute;right:-4vw;bottom:-5vw;width:44vw;height:auto;opacity:.07}</style>
+<div class="foto" data-v="equipo" hidden><img loading="lazy" src="img/origen-2000.webp" srcset="img/origen-rayo-640.webp 640w,img/origen-2000.webp 2000w" sizes="100vw" style="object-position:40% 40%" alt="Triatletas en el malecón al terminar una etapa de competencia, con el mar al fondo"></div>
+<section class="r hist p" data-v="inicio equipo"><img class="iso" src="img/Rayo_Bike-12.webp" width="880" height="622" alt="" loading="lazy">
+<h2 class="big" style="--n:9.18;--m:9.18"><span>Todo comenzó</span><span>con un «no».</span></h2>
+<div class="two gap" data-v="inicio"><p class="lead txt">Rayo nace de una segunda oportunidad. Después de una pausa que parecía definitiva, un primer triatlón 70.3 en 2018 abrió una nueva etapa. Hoy la compartimos en equipo.</p><div><a class="btn" href="#equipo">Leer la historia</a></div></div>
+<div class="rel" data-v="equipo" hidden>
+<p class="abre">Nuestra historia empieza con la posibilidad de no volver a hacer deporte.</p>
+<div><h3>La pausa</h3><p>Era una etapa dedicada al fútbol, hasta que una enfermedad obligó a parar. La pregunta ya no era cuándo volver a la cancha, sino si habría regreso.</p></div>
+<div><h3>El proceso</h3><p>Siguieron años de tratamiento, paciencia y fe, con personas que supieron acompañar. Un día llegó el alta médica y, con ella, la oportunidad de empezar otra vez.</p></div>
+<div><h3>El regreso</h3><p>En 2018, en San Gil, Querétaro, llegó el primer triatlón: un 70.3. Lo que parecía el final del deporte se convirtió en el comienzo de otra etapa.</p></div>
+<div><h3>El equipo</h3><p>De ahí nace Rayo Bike Team, para acompañar a otras personas en su propio comienzo. Si tú también traes un «no», aquí hay lugar para volver a empezar.</p></div>
+<p class="abre">Soñarlo no es suficiente, pero es el principio.</p>
+</div>
+</section>
+<div class="foto" data-v="inicio"><img loading="lazy" src="img/origen-2000.webp" srcset="img/origen-rayo-640.webp 640w,img/origen-2000.webp 2000w" sizes="100vw" style="object-position:40% 40%" alt="Triatletas en el malecón al terminar una etapa de competencia, con el mar al fondo"></div>
+
+<section class="k two ed" data-v="equipo" hidden><div class="in"><h2>Quién te acompaña</h2><div class="txt lead"><h3 style="font-size:clamp(24px,2.8vw,40px)">Rodrigo Lorenzo</h3><p style="margin-top:14px">Triatleta IRONMAN y entrenador certificado por la Federación Mexicana de Triatlón (FMTRI). Compite desde 2018 y ha participado en distancias Sprint, 70.3 e IRONMAN.</p><p>Su trabajo es planificar, dar seguimiento y estar disponible para tus dudas. El protagonista eres tú.</p><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Hablar con el entrenador</a></div></div></div>
+<figure><img loading="lazy" src="img/equipo-gradas-1600.webp" srcset="img/equipo-gradas-800.webp 800w,img/equipo-gradas-1600.webp 1600w" sizes="(max-width:760px) 100vw,50vw" style="object-position:52% 68%" alt="Cinco integrantes de Rayo Bike Team abrazados frente a unas gradas de piedra"></figure></section>
+<!-- ===== MOMENTOS ===== -->
+<style>
+.mhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:clamp(56px,7vw,90px) var(--g) 40px}
+.arr{display:flex;gap:10px}.arr button{width:50px;padding:0}.arr svg{width:22px;height:22px}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.car li{flex:0 0 50%;scroll-snap-align:start;height:clamp(440px,64vw,900px)}@media(max-width:760px){.car li{flex-basis:86%;height:118vw}}
+</style>
+<section data-v="inicio equipo" aria-labelledby="mt"><div class="mhead"><h2 id="mt">Momentos del equipo</h2><div class="arr"><button class="btn" id="prev" aria-label="Fotos anteriores"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M24 13H3M11 5l-8 8 8 8"/></svg></button><button class="btn" id="next" aria-label="Fotos siguientes"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2 13h21M15 5l8 8-8 8"/></svg></button></div></div>
+<ul class="car" id="car" tabindex="0" aria-label="Fotografías del equipo">
+<li><img loading="lazy" src="img/equipo-momento-01.webp" alt="Atleta con los brazos en alto y medalla al cuello al terminar una carrera">
+<li><img loading="lazy" src="img/equipo-mural-1600.webp" srcset="img/equipo-mural-800.webp 800w,img/equipo-mural-1600.webp 1600w" sizes="(max-width:760px) 86vw,50vw" style="object-position:55% 70%" alt="Cuatro atletas del equipo se abrazan frente a un mural de piedra">
+<li><img loading="lazy" src="img/foto-09-1200.webp" srcset="img/foto-09-640.webp 640w,img/foto-09-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Ciclistas en círculo juntan sus bebidas después de rodar">
+<li><img loading="lazy" src="img/foto-02-1200.webp" srcset="img/foto-02-640.webp 640w,img/foto-02-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Triatleta llega a la meta con la bandera de México en alto">
+<li><img loading="lazy" src="img/foto-08-1200.webp" srcset="img/foto-08-640.webp 640w,img/foto-08-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Tres atletas muerden sus medallas en el Triatlón San Gil, Querétaro">
+<li><img loading="lazy" src="img/foto-06-1200.webp" srcset="img/foto-06-640.webp 640w,img/foto-06-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:42% 50%" alt="Dos ciclistas descansan sobre sus bicis en una plaza de piedra">
+<li><img loading="lazy" src="img/foto-05-1200.webp" srcset="img/foto-05-640.webp 640w,img/foto-05-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Atleta muestra su medalla en el Zócalo, con la bandera de México al fondo">
+<li><img loading="lazy" src="img/equipo-momento-02.webp" alt="Corredora muestra su medalla en la zona de meta">
+<li><img loading="lazy" src="img/foto-16-1200.webp" srcset="img/foto-16-640.webp 640w,img/foto-16-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Dos integrantes del equipo posan frente a un jersey amarillo gigante en L’Étape">
+<li><img loading="lazy" src="img/foto-15-1200.webp" srcset="img/foto-15-640.webp 640w,img/foto-15-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Ciclista en una ruta junto a pastizales">
+<li><img loading="lazy" src="img/foto-12-1200.webp" srcset="img/foto-12-640.webp 640w,img/foto-12-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Atleta celebra con los brazos en alto sobre el escenario">
+<li><img loading="lazy" src="img/foto-04-1200.webp" srcset="img/foto-04-640.webp 640w,img/foto-04-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Corredor con número de competencia sobre la avenida">
+<li><img loading="lazy" src="img/foto-18-1200.webp" srcset="img/foto-18-640.webp 640w,img/foto-18-1200.webp 1200w" sizes="(max-width:760px) 100vw,50vw" style="object-position:50% 50%" alt="Ciclista a contraluz en una carretera abierta">
+</ul></section>
+
+
+
+<!-- ===== PLANES ===== -->
+<style>
+.price{font-size:clamp(76px,15.5vw,250px);line-height:1;letter-spacing:.02em;color:var(--rojo)}
+.price small{margin-left:16px;font-size:18px;letter-spacing:.1em;text-transform:uppercase;color:var(--negro)}
+.costs{margin-top:34px}.costs div{display:flex;justify-content:space-between;gap:20px;align-items:baseline}.costs dd{font-size:clamp(20px,2.4vw,32px);white-space:nowrap}
+.plan{margin-top:50px}
+</style>
+<section class="p" data-v="inicio triatlon ciclismo running metodologia planes"><h2>Un solo plan. Todas las disciplinas.</h2>
+<p class="price plan">$950<small>MXN al mes</small></p>
+<div class="two gap" style="margin-top:20px"><div><dl class="hair costs"><div><dt>Inscripción, con playera del equipo</dt><dd>$600</dd></div><div><dt>Primera mensualidad</dt><dd>$950</dd></div><div><dt>Inversión inicial</dt><dd>$1,550</dd></div></dl><div class="btns"><a class="btn" data-wa="inscribir" href="https://wa.me/525653265720">Quiero inscribirme</a><a class="btn" href="#planes" data-no="planes">Ver condiciones</a></div></div>
+<ul class="hair" style="margin-top:34px"><li>Evaluación inicial de nivel, experiencia y objetivos<li>Plan personalizado en TrainingPeaks y planificación semanal<li>Seguimiento de tu progreso y ajustes según tu evolución<li>Comunicación directa con tu entrenador<li>Entrenamientos grupales programados<li>Triatlón, ciclismo y carrera, combinables entre sí</ul></div>
+</section>
+<section class="k p" data-v="planes" hidden><h2>Condiciones</h2><div class="two gap" style="margin-top:40px"><div class="txt"><h3>Modalidad</h3><p style="margin:10px 0 34px">Entrenas a distancia y te sumas a las sesiones grupales presenciales programadas.</p><h3>Vigencia y renovación</h3><p style="margin-top:10px">Tu plan inicia en la fecha que acordemos contigo y se renueva mes con mes, con tu pago dentro de los primeros 10 días naturales de cada periodo.</p></div><div class="txt"><h3>Qué no incluye</h3><p style="margin:10px 0 34px">Inscripciones a competencias, traslados, equipamiento ni otros gastos personales.</p><h3>Pausas, cancelaciones y reembolsos</h3><p style="margin-top:10px">Puedes cancelar cuando quieras, sin penalización. <a href="#terminos">Ver términos completos</a></p></div></div></section>
+
+<section class="p two gap" data-v="eventos" hidden><h2>Por ahora no hay fechas publicadas</h2><div class="txt lead"><p>Cuando se confirme una sesión o competencia, aparecerá aquí con fecha, sede y punto de reunión.</p><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Preguntar por la próxima</a><a class="btn" href="https://www.instagram.com/rayobiketeam" rel="noopener">Instagram</a></div></div></section>
+
+<!-- ===== SESIONES ===== -->
+<style>.sedes{margin-top:clamp(36px,5vw,64px)}.sedes li{letter-spacing:.08em;font-size:clamp(18px,5.4vw,84px);line-height:1.1;padding:clamp(14px,1.8vw,26px) 0}</style>
+<section class="v p" data-v="inicio eventos"><div class="two gap"><h2>Nos vemos en la ruta</h2><p class="txt">Las sesiones grupales complementan tu plan. Fecha, horario y punto de reunión se avisan antes de cada una.</p></div>
+<ul class="hair sedes up"><li>Espejo de los Lirios<li>Vía Recreativa<li>Texcoco</ul><p style="margin-top:20px">Y otras sedes, según la sesión.</p></section>
+
+<!-- ===== PREGUNTAS ===== -->
+<style>
+details summary{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:18px;line-height:1.4;cursor:pointer;list-style:none;min-height:30px}summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:20px;height:20px;stroke:currentColor;stroke-width:1.4;transition:transform .2s}details[open] svg{transform:rotate(45deg)}details p{padding:12px 40px 6px 0;max-width:62ch}
+</style>
+<section class="p two gap" data-v="inicio planes metodologia"><h2>Preguntas frecuentes</h2><div class="hair" id="faq">
+<details open><summary>¿Necesito experiencia previa?</summary><p>No. La evaluación inicial sirve justo para eso: tu plan empieza en el nivel que tienes hoy.</p></details>
+<details><summary>¿Puedo entrenar a distancia?</summary><p>Sí. Recibes tu plan en TrainingPeaks y mantienes comunicación directa con tu entrenador, estés donde estés.</p></details>
+<details><summary>¿Qué incluye el plan y la inscripción?</summary><p>La mensualidad de $950 MXN incluye evaluación, plan personalizado, seguimiento, ajustes y sesiones grupales programadas. La inscripción de $600 MXN incluye la playera del equipo.</p></details>
+<details><summary>¿Puedo combinar disciplinas?</summary><p>Sí. Triatlón, ciclismo y carrera pueden convivir en un mismo plan.</p></details>
+<details><summary>¿Cómo se organizan los entrenamientos grupales?</summary><p>Se programan en sedes como Espejo de los Lirios, Vía Recreativa y Texcoco. Avisamos fecha, horario y punto de reunión con anticipación.</p></details>
+<details><summary>¿El entrenador estará presente en todas mis sesiones?</summary><p>No. Las sesiones grupales complementan tu plan, pero no implican acompañamiento presencial permanente. El seguimiento de tu plan se hace a distancia.</p></details>
+</div></section>
+
+<!-- ===== FORMULARIO ===== -->
+<style>
+form{display:grid;gap:26px}label,legend{display:block;font-size:14px}label small{font-size:14px;color:var(--gris)}
+.f{width:100%;min-height:48px;padding:10px 0;border:0;border-bottom:1px solid var(--gris);border-radius:0;background:transparent;color:#fff;font:400 16px/1.4 Poppins,Arial,sans-serif;letter-spacing:.02em}
+select.f{appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' fill='none' stroke='%23fff'%3E%3Cpath d='M1 1l7 7 7-7'/%3E%3C/svg%3E") no-repeat right 4px center}select.f option{color:#111318}
+.f:focus-visible{outline-offset:2px}.f[aria-invalid=true]{border-bottom:2px solid #fff}.err{font-size:14px;margin-top:6px}.err::before{content:"";display:inline-block;width:10px;height:10px;background:var(--rojo);border:1px solid #fff;border-radius:50%;margin-right:8px}
+.chk{display:flex;gap:14px;align-items:flex-start}.chk input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--rojo)}.pot{position:absolute;left:-9999px}
+.dat{margin-top:34px}.dat a{overflow-wrap:anywhere}#estado:not(:empty){border:1px solid;padding:18px 20px}
+</style>
+<section class="k p two gap" id="solicitud" data-v="inicio triatlon ciclismo running contacto"><div><h2>Cuéntanos tu objetivo</h2><p class="txt" style="margin-top:24px">Déjanos tus datos y te contactamos, o escríbenos directo por WhatsApp.</p>
+<dl class="hair dat"><div><dt>WhatsApp</dt><dd class="lead"><a data-wa href="https://wa.me/525653265720">+52 56 5326 5720</a></dd></div><div><dt>Instagram</dt><dd class="lead"><a href="https://www.instagram.com/rayobiketeam" rel="noopener">@rayobiketeam</a></dd></div><div><dt>Sede</dt><dd class="lead">Cuautitlán Izcalli, Estado de México</dd></div></dl></div>
+<form name="prospectos" method="POST" data-netlify="true" netlify-honeypot="empresa" novalidate>
+<input type="hidden" name="form-name" value="prospectos"><p class="pot" aria-hidden="true"><label>No llenar <input name="empresa" tabindex="-1" autocomplete="off"></label></p>
+<div><label for="nombre">Nombre completo</label><input class="f" id="nombre" name="nombre" autocomplete="name" required></div>
+<div><label for="correo">Correo electrónico</label><input class="f" id="correo" name="correo" type="email" autocomplete="email" required></div>
+<div><label for="whatsapp">WhatsApp <small>(opcional)</small></label><input class="f" id="whatsapp" name="whatsapp" type="tel" autocomplete="tel"></div>
+<div class="two gap" style="row-gap:26px"><div><label for="disciplina">Disciplina</label><select class="f" id="disciplina" name="disciplina" required><option value="">Elige una</option><option>Triatlón</option><option>Ciclismo</option><option>Running</option><option>Varias</option></select></div>
+<div><label for="experiencia">Experiencia</label><select class="f" id="experiencia" name="experiencia" required><option value="">Elige una</option><option>Estoy empezando</option><option>Recreativa</option><option>Competitiva</option></select></div></div>
+<div><label for="objetivo">¿Qué quieres lograr? <small>No incluyas información médica.</small></label><textarea class="f" id="objetivo" name="objetivo" rows="3" maxlength="400" required></textarea></div>
+<div><label class="chk" for="acepto"><input type="checkbox" id="acepto" name="consentimiento" value="Acepto" required><span>Acepto que me contacten y el <a href="#privacidad">aviso de privacidad</a>.</span></label></div>
+<p style="font-size:14px;color:var(--gris)">Oscar Rodrigo Lorenzo Múgica (Rayo Bike Team), en Cuautitlán Izcalli, es responsable de tus datos. Pedimos los de este formulario, y tu WhatsApp si lo compartes, para responderte, orientarte y preparar tu inscripción si la decides. Para limitar su uso, escribe a hola@rayobiketeam.com. Conoce tus derechos en el <a href="#privacidad">aviso de privacidad</a>.</p>
+<div><button class="btn">Enviar solicitud</button></div><p id="estado" role="status"></p>
+</form></section>
+
+<!-- ===== CIERRE PARA PÁGINAS SIN FORMULARIO ===== -->
+<section class="r p" data-v="equipo metodologia planes" hidden><h2 class="big" style="--n:10.12;--m:7.29"><span>Tu próximo <span class="j">reto</span></span><span>empieza hoy</span></h2><div class="btns"><a class="btn" data-wa href="https://wa.me/525653265720">Escribir por WhatsApp</a><a class="btn" href="#contacto">Llenar formulario</a></div></section>
+
+<!-- ===== LEGALES, GRACIAS, 404 ===== -->
+<style>
+.legal h1{font-size:clamp(26px,5vw,64px)}.legal>div{max-width:760px}.legal .f0{margin:16px 0 50px}
+.legal h2{font-size:18px;line-height:1.35;border-top:1px solid;padding-top:26px;margin-top:40px}.legal p,.legal ul{margin-top:14px}.legal li{padding-left:22px;position:relative;margin-top:8px}.legal li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:currentColor}
+</style>
+<section class="p legal" data-v="privacidad" hidden><h1>Aviso de privacidad</h1><div><p class="f0">Última actualización: 23 de diciembre de 2026</p>
+<h2>Quién cuida tus datos</h2>
+<p>Oscar Rodrigo Lorenzo Múgica, titular de Rayo Bike Team, es responsable del uso y la protección de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+<ul><li>Ubicación: Cuautitlán Izcalli, Estado de México<li>Correo: hola@rayobiketeam.com<li>WhatsApp: +52 56 5326 5720</ul>
+<h2>Qué datos pedimos</h2>
+<p>Nombre, correo electrónico, disciplina, nivel de experiencia y objetivo deportivo. Tu número de WhatsApp es opcional en el formulario, y lo recibimos si nos escribes por ahí.</p>
+<p>En este sitio no pedimos datos sensibles, como información de salud. No los incluyas en tu mensaje. Si te inscribes y hacen falta para entrenar con seguridad, te los pediremos aparte, con tu consentimiento expreso y por escrito.</p>
+<p>Si te inscribes, también podemos tomar fotos y videos en entrenamientos y eventos.</p>
+<h2>Para qué los usamos</h2>
+<ul><li>Responder a tu solicitud y resolver tus dudas.<li>Orientarte sobre el plan adecuado para tu nivel y objetivo.<li>Preparar tu inscripción, si decides entrenar con nosotros.<li>Mostrar la vida del equipo con fotos y videos en este sitio, en redes sociales y en nuestros materiales. Puedes pedir que quitemos cualquier imagen en la que aparezcas.</ul>
+<p>Estas finalidades requieren tu consentimiento, que nos das al marcar la casilla del formulario o al escribirnos. El uso de tu imagen lo autorizas al inscribirte. No usamos tus datos para enviarte publicidad. Si algún día queremos hacerlo, te pediremos permiso antes.</p>
+<h2>Con quién los compartimos</h2>
+<p>No vendemos ni transferimos tus datos a terceros, salvo cuando una autoridad los requiera conforme a la ley. Usamos servicios que los procesan por nosotros, y pueden guardarlos fuera de México: Netlify para el sitio y el formulario, y WhatsApp para los mensajes. Si te inscribes, también TrainingPeaks para tu plan.</p>
+<h2>Cuánto tiempo los guardamos</h2>
+<p>Si no te inscribes, borramos tu solicitud a más tardar en 12 meses. Si te inscribes, los conservamos mientras entrenes con nosotros y el tiempo que exijan las obligaciones legales. El sitio usa conexión cifrada y solo las personas que atienden tu solicitud tienen acceso a tus datos.</p>
+<h2>Tus derechos</h2>
+<p>Puedes acceder a tus datos, corregirlos, pedir que los eliminemos u oponerte a su uso. También puedes limitar su uso o retirar tu consentimiento en cualquier momento. Es gratuito. Escribe a hola@rayobiketeam.com e incluye:</p>
+<ul><li>Tu nombre y un medio para responderte.<li>Un documento que acredite tu identidad o la de tu representante legal.<li>Los datos de los que se trata y lo que solicitas. Si es una corrección, el dato correcto y su comprobante.</ul>
+<p>Te responderemos en un máximo de 20 días hábiles. Si tu solicitud procede, la haremos efectiva en los 15 días hábiles siguientes. Si no estás conforme, puedes acudir a la Secretaría Anticorrupción y Buen Gobierno.</p>
+<h2>Cookies y cambios a este aviso</h2>
+<p>Este sitio no usa cookies de publicidad ni de medición. Si eso cambia, o si modificamos este aviso, publicaremos aquí la nueva versión con su fecha. Si necesitamos tus datos para algo distinto, te pediremos consentimiento de nuevo.</p>
+</div></section>
+<section class="p legal" data-v="terminos" hidden><h1>Términos y condiciones</h1><div><p class="f0">Última actualización: 23 de diciembre de 2026</p>
+<h2>Quiénes somos</h2>
+<p>Estos términos aplican al sitio y a los entrenamientos de Rayo Bike Team. El responsable del servicio es Oscar Rodrigo Lorenzo Múgica, en Cuautitlán Izcalli, Estado de México. Para aclaraciones y quejas: hola@rayobiketeam.com o WhatsApp +52 56 5326 5720.</p>
+<h2>Qué incluye el servicio</h2>
+<p>Evaluación inicial, plan personalizado en TrainingPeaks, seguimiento, ajustes, comunicación con tu entrenador y sesiones grupales programadas. Puedes combinar triatlón, ciclismo y carrera.</p>
+<p>No incluye inscripciones a competencias, traslados, equipamiento ni otros gastos personales. Las sesiones grupales complementan tu plan y no implican acompañamiento presencial permanente.</p>
+<h2>Precios y pago</h2>
+<ul><li>Inscripción: $600 MXN, pago único. Incluye la playera del equipo.<li>Mensualidad: $950 MXN.<li>Total para empezar: $1,550 MXN.</ul>
+<p>Son precios finales. Te confirmamos la forma de pago antes de inscribirte. Si la mensualidad cambia, te avisaremos con al menos 15 días naturales de anticipación, y el nuevo precio nunca se aplicará a un periodo ya pagado.</p>
+<h2>Inicio y renovación</h2>
+<p>Tu plan inicia en la fecha que acordemos y se renueva mes con mes. Para continuar, realiza tu pago dentro de los primeros 10 días naturales de cada periodo mensual. No hacemos cargos automáticos.</p>
+<h2>Pausas</h2>
+<p>Puedes pausar tu plan una vez por periodo pagado, hasta por 30 días naturales. Avísanos antes de detenerte y conservamos los días que te queden. No necesitas darnos detalles médicos.</p>
+<h2>Cancelaciones y reembolsos</h2>
+<ul><li>Puedes cancelar cuando quieras, sin penalización, por correo o WhatsApp.<li>Si nosotros no podemos darte el servicio, te devolvemos la parte que no hayas recibido.</ul>
+<p>Los reembolsos se hacen en un máximo de 10 días hábiles.</p>
+<h2>Tu salud y seguridad</h2>
+<p>Entrenar implica esfuerzo físico y riesgos. Antes de empezar, consulta a tu médico, sobre todo si tienes una condición de salud o llevas tiempo sin hacer ejercicio. Sigue sus indicaciones, avísanos si algo te impide entrenar y detente si te sientes mal. Nuestra orientación no sustituye la atención médica.</p>
+<p>En ruta, usa casco y equipo en buen estado, y respeta las normas de tránsito. No garantizamos resultados deportivos: dependen de muchos factores. Nada en estos términos limita la responsabilidad que nos corresponda por ley.</p>
+<h2>Sesiones grupales y menores de edad</h2>
+<p>Podemos cambiar o cancelar una sesión por clima, seguridad o causas ajenas al equipo, y te avisaremos lo antes posible. Las personas menores de 18 años necesitan autorización por escrito de su madre, padre o tutor.</p>
+<h2>Fotografías y contenido</h2>
+<p>Al inscribirte, nos autorizas a usar fotos y videos de entrenamientos y eventos en los que aparezcas, en este sitio, en redes sociales y en materiales del equipo. Si alguna imagen te incomoda, pídenos que la quitemos por correo o WhatsApp y dejaremos de usarla. No tienes que explicarnos el motivo.</p>
+<p>Tu plan es personal: no lo revendas ni lo publiques. El logotipo, los textos y las fotos del sitio no pueden usarse sin permiso.</p>
+<h2>Ley aplicable</h2>
+<p>Estos términos se rigen por las leyes de México. Primero buscaremos resolver contigo cualquier desacuerdo. También puedes acudir a la Procuraduría Federal del Consumidor (Profeco). El uso de tus datos se explica en el <a href="#privacidad">aviso de privacidad</a>.</p>
+</div></section>
+<section class="k p" data-v="gracias" hidden><h1 class="big" style="--n:4.97;--m:4.97"><span>Gracias</span></h1><p class="lead" style="margin-top:30px">Recibimos tu solicitud. Te contactaremos pronto.</p><div class="btns"><a class="btn" href="#inicio">Volver al inicio</a></div></section>
+<section class="k p" data-v="no-encontrada" hidden><h1 class="big" style="--n:7.93;--m:4.67"><span>Ruta <span class="j">perdida</span></span></h1><p class="lead" style="margin-top:30px">No encontramos esta página. Retoma el camino desde aquí.</p><div class="btns"><a class="btn" href="#inicio">Ir al inicio</a><a class="btn" href="#contacto">Contacto</a></div></section>
+</main>
+
+<style>
+footer{padding:clamp(60px,8vw,110px) var(--g) 30px}footer .cen{width:min(420px,74vw);margin:0 auto clamp(50px,6vw,80px)}
+footer nav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px}footer a{font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:12px 0;display:block}footer a:hover{text-decoration:underline}
+footer .fin{text-align:center;font-size:13px;margin-top:26px}
+</style>
+<footer><div class="cen"><img loading="lazy" src="img/Rayo_Bike-13.webp" width="900" height="583" alt="Rayo Bike Team"></div>
+<nav aria-label="Pie de página"><ul><li><a href="#eventos">Eventos</a><li><a href="#contacto">Contacto</a><li><a href="https://www.instagram.com/rayobiketeam" rel="noopener">Instagram</a><li><a data-wa href="https://wa.me/525653265720">WhatsApp</a><li><a href="#privacidad">Privacidad</a><li><a href="#terminos">Términos</a></ul></nav>
+<p class="fin">Rayo Bike Team, Cuautitlán Izcalli, Estado de México</p></footer>
+
+<script></script>
+</body>
+</html>
