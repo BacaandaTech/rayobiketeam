@@ -1,5 +1,6 @@
 [build]
-  publish = "."
+   command = "python3 Rayo_Bike_Team_GitHub_web/construir.py"
+  publish = "Rayo_Bike_Team_GitHub_web/sitio"
 [[headers]]
   for = "/*"
   [headers.values]
